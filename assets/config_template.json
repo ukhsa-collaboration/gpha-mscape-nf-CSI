@@ -4,7 +4,7 @@
 "project": "CSI",
 "author": "GPHA",
 "contact": "GenomicsPublicHealthAnalysis@ukhsa.gov.uk",
-"data_folder": "/shared/team/rachael/clinical_meetings/gpha-mscape-nf-CSI_dev/results/climb-id/",
+"data_folder": "/results/climb-id/",
 "doc_id": "climb-id",
 "run_date": "today",
 "created_date": "today",
