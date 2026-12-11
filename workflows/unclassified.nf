@@ -8,6 +8,7 @@ include { CONTIG_SUMMARY } from '../subworkflows/contig_summary'
 include { CLASSIFY_CONTIGS } from '../subworkflows/classify_contigs'
 include { CLASSIFICATION_SUMMARY } from '../subworkflows/classification_summary'
 include { PLOT_CLASSIFICATION_RESULTS } from '../subworkflows/plot_classification_results'
+include { WRITE_CONFIG } from '../subworkflows/write_config'
 include { WRITE_REPORT } from '../subworkflows/write_report'
 
 workflow UNCLASSIFIED_INVESTIGATION {
@@ -86,8 +87,12 @@ workflow UNCLASSIFIED_INVESTIGATION {
     
       PLOT_CLASSIFICATION_RESULTS(ch_sankey_input)
 
-      ch_config_input = ch_reads.combine(ch_template)
+      ch_config_input = ch_reads.combine(ch_template).view()
 
-      WRITE_REPORT(ch_config_input)
+      WRITE_CONFIG(ch_config_input)
+
+      //ch_report_input = WRITE_CONFIG.out.config.view()
+
+      //WRITE_REPORT(ch_report_input)
 
 }

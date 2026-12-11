@@ -1,13 +1,13 @@
 #!/usr/bin/env nextflow
 
-include { WRITE_CONFIG } from '../modules/report_config'
+include { REPORT_GENERATION } from '../modules/html_report'
 
 workflow WRITE_REPORT {
     take:
-    ch_config_input 
+    ch_report_input 
 
     main:
-        WRITE_CONFIG(ch_config_input)
+        REPORT_GENERATION(ch_report_input)
 
 
 }

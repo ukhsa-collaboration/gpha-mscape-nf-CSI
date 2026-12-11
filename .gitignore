@@ -3,6 +3,10 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# To ignore
+inputs/
+results/
+
 # C extensions
 *.so
 

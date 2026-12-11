@@ -1,0 +1,104 @@
+{"report_title": "climb-id",
+"report_description": "This report presents the per-sample results of the unclassified investigation pipeline (a workflow within the CSI pipeline)",
+"report_repo": "",
+"project": "CSI",
+"author": "GPHA",
+"contact": "GenomicsPublicHealthAnalysis@ukhsa.gov.uk",
+"data_folder": "/shared/team/rachael/clinical_meetings/gpha-mscape-nf-CSI_dev/results/climb-id/",
+"doc_id": "climb-id",
+"run_date": "today",
+"created_date": "today",
+"sections" : [
+    {
+        "section": 1,
+        "section_title": "Tobacco mapping",
+        "section_description": "Results from read mapping to the tobacco reference genome"
+    },
+    {
+        "section": 2,
+        "section_title": "de novo assembly",
+        "section_description": "Results of de novo assembly of unclassified reads using Flye"
+    },
+    {
+        "section": 3,
+        "section_title": "Kraken sankey plots",
+        "section_description": "Results of Kraken classification, summarised as sankey plots"
+    },
+    {
+        "section": 4,
+        "section_title": "Kraken read classifications",
+        "section_description": "Detailed results of Kraken read classification"
+    },
+    {
+        "section": 5,
+        "section_title": "Kraken contig classifications",
+        "section_description": "Detailed results of Kraken contig classification"
+    }
+],
+"components" : [
+    {
+        "component": 1,
+        "child_of_section": 1,
+        "component_title": "Tobacco mapping stats",
+        "component_description": "mapping/climb-id_mapping_stats_text.txt",
+        "component_type": 2,
+        "component_link": "mapping/climb-id_mapping_stats.csv"
+    },
+    {
+        "component": 2,
+        "child_of_section": 2,
+        "component_title": "Results of Flye de novo assembly",
+        "component_description": "flye/climb-id_de_novo_assembly_stats_text.txt",
+        "component_type": 1,
+        "component_link": "flye/climb-id_de_novo_assembly_stats.html"
+    },
+    {
+        "component": 3,
+        "child_of_section": 3,
+        "component_title": "Kraken results for reads",
+        "component_description": "sankey/climb-id_read_sankey_text.txt",
+        "component_type": 1,
+        "component_link": "sankey/climb-id_read_sankey.html"
+    },
+    {
+        "component": 4,
+        "child_of_section": 3,
+        "component_title": "Kraken results for contigs",
+        "component_description": "sankey/climb-id_contig_sankey_text.txt",
+        "component_type": 1,
+        "component_link": "sankey/climb-id_contig_sankey.html"
+    },
+    {
+        "component": 5,
+        "child_of_section": 4,
+        "component_title": "PlusPF read classifications",
+        "component_description": "",
+        "component_type": 2,
+        "component_link": "kraken/climb-id_reads_kraken2_pluspf_summary.csv"
+    },
+    {
+        "component": 6,
+        "child_of_section": 4,
+        "component_title": "Viper read classifications",
+        "component_description": "",
+        "component_type": 2,
+        "component_link": "kraken/climb-id_reads_kraken2_viper_summary.csv"
+    },
+    {
+        "component": 7,
+        "child_of_section": 5,
+        "component_title": "PlusPF contig classifications",
+        "component_description": "",
+        "component_type": 2,
+        "component_link": "kraken/climb-id_contigs_kraken2_pluspf_summary.csv"
+    },
+    {
+        "component": 8,
+        "child_of_section": 5,
+        "component_title": "Viper contig classifications",
+        "component_description": "",
+        "component_type": 2,
+        "component_link": "kraken/climb-id_contigs_kraken2_viper_summary.csv"
+    }
+]
+}

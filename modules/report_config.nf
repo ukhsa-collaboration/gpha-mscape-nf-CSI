@@ -1,6 +1,6 @@
 #!/usr/bin/env nextflow
 
-process WRITE_CONFIG{
+process EDIT_CONFIG{
     /*
         This process takes the template config file and adds the climb-id and dates.
 
